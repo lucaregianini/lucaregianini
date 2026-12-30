@@ -12,12 +12,16 @@ I build apps, home automation and the hardware behind them. Most of it starts as
 <td width="50%" valign="top"><a href="https://github.com/lucaregianini/Pace"><img src="images/pace.jpg" alt="Pace"></a><br><b><a href="https://github.com/lucaregianini/Pace">Pace</a></b><br>Training analysis for runners and cyclists.</td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://github.com/lucaregianini/Forma"><img src="images/forma.jpg" alt="Forma"></a><br><b><a href="https://github.com/lucaregianini/Forma">Forma</a></b><br>A Mac app that converts files without uploading them.</td>
+<td width="50%" valign="top"><a href="https://github.com/lucaregianini/ScrollSwitch"><img src="images/scrollswitch.jpg" alt="ScrollSwitch"></a><br><b><a href="https://github.com/lucaregianini/ScrollSwitch">ScrollSwitch</a></b><br>Lets a Mac trackpad and mouse scroll in different directions.</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/lucaregianini/esp32c3-findmy-tracker"><img src="images/tracker.jpg" alt="DIY Find My tracker"></a><br><b><a href="https://github.com/lucaregianini/esp32c3-findmy-tracker">DIY Find My tracker</a></b><br>A homemade tracker for about €8.</td>
 <td width="50%" valign="top"><a href="https://github.com/lucaregianini/dog-feeder"><img src="images/dog.jpg" alt="Dog feeder"></a><br><b><a href="https://github.com/lucaregianini/dog-feeder">Dog feeder</a></b><br>A 3D-printed feeder that opens from your phone.</td>
 </tr>
 </table>
 
-**Smaller projects:** [ScrollSwitch](https://github.com/lucaregianini/ScrollSwitch), for scrolling two ways on a Mac · [Carrier AC for ESPHome](https://github.com/lucaregianini/esphome-carrier-40bit-climate) · [Rewise for Home Assistant](https://github.com/lucaregianini/rewise-home-assistant)
+**Smaller projects:** [Carrier AC for ESPHome](https://github.com/lucaregianini/esphome-carrier-40bit-climate) · [Rewise for Home Assistant](https://github.com/lucaregianini/rewise-home-assistant)
 
 **What I use:** Swift and SwiftUI · Python · JavaScript · Kotlin · ESP32 and ESPHome · Home Assistant · KiCad · 3D printing
 
