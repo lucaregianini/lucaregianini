@@ -13,7 +13,7 @@ I'm 15, Brazilian, and I live in Malta. I build apps, home automation and the ha
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/lucaregianini/Forma"><img src="images/forma.jpg" alt="Forma"></a><br><b><a href="https://github.com/lucaregianini/Forma">Forma</a></b><br>A Mac app that converts files without uploading them.</td>
-<td width="50%" valign="top"><a href="https://github.com/lucaregianini/ScrollSwitch"><img src="images/scrollswitch.jpg" alt="ScrollSwitch"></a><br><b><a href="https://github.com/lucaregianini/ScrollSwitch">ScrollSwitch</a></b><br>Lets a Mac trackpad and mouse scroll in different directions.</td>
+<td width="50%" valign="top"><a href="https://github.com/lucaregianini/remy"><img src="images/remy.jpg" alt="Remy"></a><br><b><a href="https://github.com/lucaregianini/remy">Remy</a></b><br>An AI employee on WhatsApp that asks before it acts.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/lucaregianini/esp32c3-findmy-tracker"><img src="images/tracker.jpg" alt="DIY Find My tracker"></a><br><b><a href="https://github.com/lucaregianini/esp32c3-findmy-tracker">DIY Find My tracker</a></b><br>A homemade tracker for about €8.</td>
@@ -21,7 +21,7 @@ I'm 15, Brazilian, and I live in Malta. I build apps, home automation and the ha
 </tr>
 </table>
 
-**Smaller projects:** [Carrier AC for ESPHome](https://github.com/lucaregianini/esphome-carrier-40bit-climate) · [Rewise for Home Assistant](https://github.com/lucaregianini/rewise-home-assistant)
+**Smaller projects:** [ScrollSwitch](https://github.com/lucaregianini/ScrollSwitch), for scrolling two ways on a Mac · [Carrier AC for ESPHome](https://github.com/lucaregianini/esphome-carrier-40bit-climate) · [Rewise for Home Assistant](https://github.com/lucaregianini/rewise-home-assistant)
 
 **What I use:** Swift and SwiftUI · Python · JavaScript · Kotlin · ESP32 and ESPHome · Home Assistant · KiCad · 3D printing
 
