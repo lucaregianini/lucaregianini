@@ -1,6 +1,6 @@
 # Hi, I'm Luca
 
-I build apps, home automation and the hardware behind them. Most of it starts as something my family or I actually need.
+I'm 15, Brazilian, and I live in Malta. I build apps, home automation and the hardware behind them. Most of it starts as something my family or I actually need.
 
 <table>
 <tr>
